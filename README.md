@@ -12,6 +12,13 @@ TrendSafe is an AI-powered web platform designed to help parents and educators b
 
 The project was developed by a four-person team during a month-long hackathon.
 
+## Product Preview
+
+![TrendSafe Dashboard](dashboard.png)
+
+The TrendSafe dashboard presents analyzed online trends,
+risk assessments, popularity indicators, and educational guidance.
+
 ## The Problem
 
 Parents and educators are not always aware of emerging online trends that may negatively affect children.
@@ -63,6 +70,11 @@ flowchart TD
 ## Achievement
 
 TrendSafe was awarded first place out of 19 participating teams at the QueenB × AppsFlyer BeSafe IV Hackathon.
+
+![Hackathon Winning Team](hackathon-team.png)
+
+First place at the QueenB × AppsFlyer BeSafe IV Hackathon,
+December 2026.
 
 ## What I Learned
 
