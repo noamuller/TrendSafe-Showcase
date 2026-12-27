@@ -14,7 +14,7 @@ The project was developed by a four-person team during a month-long hackathon.
 
 ## Product Preview
 
-![TrendSafe Dashboard](dashboard.png)
+![TrendSafe Dashboard](dashboard.jpeg)
 
 The TrendSafe dashboard presents analyzed online trends,
 risk assessments, popularity indicators, and educational guidance.
@@ -71,7 +71,7 @@ flowchart TD
 
 TrendSafe was awarded first place out of 19 participating teams at the QueenB × AppsFlyer BeSafe IV Hackathon.
 
-![Hackathon Winning Team](hackathon-team.png)
+![Hackathon Winning Team](hackathon-team.jpeg)
 
 First place at the QueenB × AppsFlyer BeSafe IV Hackathon,
 December 2026.
